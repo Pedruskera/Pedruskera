@@ -8,7 +8,7 @@ Mapa pessoal do GTA VI com 16.418 pontos, que marca sozinho o que já foi feito 
 2. Entre no app Xbox do Windows com a conta do jogo.
 3. No Xbox, salve, feche o GTA VI e espere sincronizar com a nuvem.
 4. No Save Garage, escolha Xbox Series X|S, baixe os saves e abra um deles uma vez. Ele pede o arquivo de chaves nesse passo.
-5. Com o Save Garage aberto, rode `python sincronizar.py` e abra `http://127.0.0.1:8765`.
+5. Com o Save Garage aberto, rode `python sincronizar.py` e abra `http://127.0.0.1:8791`.
 
 Para abrir no celular, na mesma rede Wi-Fi: `python sincronizar.py --rede`.
 

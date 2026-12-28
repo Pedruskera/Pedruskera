@@ -6,7 +6,7 @@ Caminho dos dados:
 
 Antes de usar: o Save Garage precisa estar aberto, e o app Xbox do Windows logado na conta do jogo.
 
-Uso:  python sincronizar.py                 sincroniza a cada 60 min e abre http://127.0.0.1:8765
+Uso:  python sincronizar.py                 sincroniza a cada 60 min e abre http://127.0.0.1:8791
       python sincronizar.py --uma-vez       sincroniza uma vez e sai
       python sincronizar.py --rede          libera o mapa para o celular na mesma rede Wi-Fi
 """
@@ -146,7 +146,7 @@ def main():
     p.add_argument("--uma-vez", action="store_true")
     p.add_argument("--rede", action="store_true", help="aceita acesso de outros aparelhos da rede local")
     p.add_argument("--minutos", type=int, default=60, help="intervalo entre sincronizações (mínimo 15)")
-    p.add_argument("--porta", type=int, default=8765)
+    p.add_argument("--porta", type=int, default=8791)
     p.add_argument("--porta-save-garage", type=int, default=7283)
     a = p.parse_args()
     sg = SaveGarage(a.porta_save_garage)
